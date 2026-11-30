@@ -5,6 +5,7 @@ Sales and profit analysis of 9,994 Superstore orders (2014 to 2017). Technology 
 <p align="center">
   <img src="images/profit-by-sub-category.png" alt="Profit by sub-category" width="600">
 </p>
+
 ## Overview
 The data is the public "Sample - Superstore" retail dataset: 9,994 order lines and 21 columns, including order and ship dates, customer segment, region, product category, sales, quantity, discount and profit. The notebook adds month, year and weekday columns from the order date, then groups sales and profit by month, category, sub-category and customer segment. All charts use Plotly.
 
@@ -25,6 +26,7 @@ Limitation: this is descriptive analysis only. It does not explain the causes, f
 <p align="center">
   <img src="images/monthly-sales.png" alt="Total sales by month of the year" width="600">
 </p>
+
 ## Approach
 - Load the CSV with `latin-1` encoding and check data types and summary statistics.
 - Parse `Order Date` and `Ship Date`. The file mixes two date styles (`11-08-2016` and `4/15/2017`), so both are converted to one month-day-year format before parsing. No dates are lost.
@@ -43,7 +45,6 @@ sales-analysis/
 │   └── sales-by-category.png
 ├── notebooks/
 │   └── superstore-sales-analysis.ipynb
-├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
